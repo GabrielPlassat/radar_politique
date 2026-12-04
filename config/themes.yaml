@@ -20,8 +20,11 @@ themes:
     mots: [véhicule électrique, véhicules électriques, voiture électrique, voitures électriques,
            automobile électrique, automobiles électriques,
            électrification, bonus écologique, leasing social, location sociale,
-           prime à la conversion, batterie, batteries]
-    ademe: ["véhicules électriques", "électrification"]
+           prime à la conversion, batterie, batteries,
+           rétrofit, rétrofit électrique, conversion électrique, verdissement des flottes,
+           flottes à faibles émissions, véhicules à faibles émissions,
+           aide à l'acquisition, aides à l'acquisition, score environnemental]
+    ademe: ["véhicules électriques", "électrification", "rétrofit"]
 
   - nom: Recharge électrique
     poids: 2
@@ -63,7 +66,10 @@ themes:
            véhicule léger, véhicules légers, véhicule léger électrique, véhicules légers électriques,
            catégorie l, catégories l, véhicules de catégorie l, l1e, l2e, l3e, l5e, l6e, l7e, l6, l7,
            deux-roues motorisé, deux-roues motorisés, deux roues motorisés, cyclomoteur, cyclomoteurs,
-           tricycle, tricycles, vélomobile, vélomobiles, engins de déplacement personnel motorisés, edpm]
+           tricycle, tricycles, vélomobile, vélomobiles, engins de déplacement personnel motorisés, edpm,
+           168/2013, permis am, brevet de sécurité routière, deux ou trois roues, véhicules à deux ou trois roues,
+           vélo à assistance électrique, vélos à assistance électrique, speed pedelec, speed pedelecs,
+           cycle à pédalage assisté, cycles à pédalage assisté, extrême défi]
     ademe: ["véhicule intermédiaire", "eXtrême Défi", "véhicules légers", "vélomobile"]
 
   - nom: Carburants alternatifs et fiscalité énergie
@@ -92,18 +98,83 @@ themes:
 
   - nom: CEE (certificats d'économies d'énergie)
     poids: 2
-    mots: [certificats d'économies d'énergie, certificat d'économies d'énergie, cee]
+    mots: [certificats d'économies d'énergie, certificat d'économies d'énergie, cee,
+           coup de pouce, fiche d'opération standardisée, fiches d'opérations standardisées]
     ademe: ["programme CEE"]
 
   - nom: Planification et stratégie climat
     poids: 2
     mots: [programmation pluriannuelle de l'énergie, ppe, stratégie nationale bas-carbone,
-           snbc, planification écologique, loi de programmation, sdmp]
+           snbc, planification écologique, loi de programmation, sdmp,
+           loi d'orientation des mobilités, lom, loi climat et résilience, lutte contre le dérèglement climatique,
+           loi-cadre, france nation verte, secrétariat général à la planification écologique, sgpe,
+           stratégie de développement des mobilités propres, conseil d'orientation des infrastructures,
+           programmation des infrastructures]
     ademe: []
+
+  - nom: Mobilités partagées et services de mobilité
+    poids: 2
+    mots: [autopartage, auto-partage, covoiturage, covoiturages, covoitureur, covoitureurs,
+           véhicule partagé, véhicules partagés, voiture partagée, voitures partagées, mobilité partagée,
+           mobilités partagées, libre-service, free-floating, location de courte durée,
+           transport à la demande, services de mobilité, service de mobilité, mobilité servicielle,
+           maas, mobility as a service, voie réservée, voies réservées, registre de preuve de covoiturage,
+           taxi, taxis, vtc, voiture de transport avec chauffeur, voitures de transport avec chauffeur,
+           transport d'utilité sociale, mobilité solidaire, mobilités solidaires, mobilité inclusive]
+    ademe: ["autopartage", "covoiturage", "transport à la demande", "mobilité solidaire"]
+
+  - nom: Mobilité rurale, territoires et dépendance automobile
+    poids: 2
+    mots: [zones rurales, zone rurale, territoires ruraux, territoire rural, ruralité, ruraux,
+           zones peu denses, territoires peu denses, périurbain, périurbains, périurbaine,
+           dépendance automobile, dépendance à la voiture, plan de mobilité, plans de mobilité,
+           plan de mobilité simplifié, plans de mobilité simplifiés, plan de mobilité employeur,
+           bassin de mobilité, bassins de mobilité, contrat opérationnel de mobilité,
+           forfait mobilités durables, forfait mobilité durable, indemnité kilométrique,
+           indemnités kilométriques, frais de transport, prime transport, chèque carburant,
+           indemnité carburant, aide au carburant, petites villes de demain, revitalisation rurale,
+           france ruralités, agenda rural, hub de mobilité, pôle d'échanges multimodal,
+           pôles d'échanges multimodaux, démobilité]
+    ademe: ["mobilité rurale", "plan de mobilité", "forfait mobilités durables", "pôle d'échanges"]
+
+  - nom: Données, numérique et véhicules connectés
+    poids: 2
+    mots: [données de mobilité, données de transport, données de déplacement, point d'accès national,
+           données ouvertes, open data, ouverture des données, espace de données, espaces de données,
+           espace européen des données de mobilité, mobility data space, services numériques multimodaux,
+           service numérique multimodal, billettique, titre de transport dématérialisé,
+           systèmes de transport intelligents, système de transport intelligent, sti,
+           véhicule connecté, véhicules connectés, véhicule autonome, véhicules autonomes,
+           véhicule automatisé, véhicules automatisés, délégation de conduite, conduite automatisée,
+           navette autonome, navettes autonomes, communs numériques, calculateur d'itinéraires,
+           calculateurs d'itinéraires]
+    ademe: ["données de mobilité", "véhicule autonome", "communs numériques"]
+
+  - nom: Sécurité routière, voirie et vitesse
+    poids: 2
+    mots: [sécurité routière, code de la route, limitation de vitesse, limitations de vitesse,
+           vitesse maximale autorisée, vitesses maximales autorisées, 80 km/h, 30 km/h, ville 30,
+           radar automatique, radars automatiques, contrôle automatisé, voiture-radar, voitures-radars,
+           permis de conduire, contrôle technique, accidents de la route, accidentalité, mortalité routière,
+           voirie, gestionnaire de voirie, gestionnaires de voirie, partage de la voirie,
+           stationnement, rues scolaires, zone de rencontre, zones de rencontre, réseau routier national,
+           routes nationales, autoroute, autoroutes, concessions autoroutières, péage, péages]
+    ademe: ["sécurité routière", "partage de la voirie", "apaisement"]
+
+  - nom: Industrie automobile, homologation et économie circulaire
+    poids: 2
+    mots: [industrie automobile, filière automobile, constructeur automobile, constructeurs automobiles,
+           équipementier, équipementiers, homologation des véhicules, homologation de type, réception des véhicules,
+           réception par type, réception individuelle, utac, net zero industry act, nzia,
+           industrie zéro émission nette, véhicules hors d'usage, véhicule hors d'usage, vhu, fin de vie des véhicules,
+           pièces détachées, pièces de rechange, pièces de réemploi, réparabilité, indice de réparabilité,
+           droit à la réparation, passeport numérique, passeport batterie, recyclage des batteries,
+           empreinte carbone des véhicules, euro 7]
+    ademe: ["filière automobile", "réparabilité", "véhicules hors d'usage", "économie circulaire mobilité"]
 
   - nom: Mobilité (général)
     poids: 1
-    mots: [mobilité, mobilités, transport, transports, covoiturage, autopartage, déplacements,
+    mots: [mobilité, mobilités, transport, transports, déplacements,
            flotte, flottes, automobile, automobiles, voiture, voitures, véhicule, véhicules,
            infrastructures de transport, routes, routier, routière]
     ademe: ["mobilité"]
@@ -173,3 +244,16 @@ sources:
       urban mobility: Mobilité (général)
       combined transport: Poids lourds, fret et logistique
       renewable fuels: Carburants alternatifs et fiscalité énergie
+      car sharing: Mobilités partagées et services de mobilité
+      multimodal digital mobility services: Données, numérique et véhicules connectés
+      intelligent transport systems: Données, numérique et véhicules connectés
+      mobility data: Données, numérique et véhicules connectés
+      automated vehicles: Données, numérique et véhicules connectés
+      road safety: Sécurité routière, voirie et vitesse
+      driving licence: Sécurité routière, voirie et vitesse
+      roadworthiness: Sécurité routière, voirie et vitesse
+      end-of-life vehicles: Industrie automobile, homologation et économie circulaire
+      type-approval: Industrie automobile, homologation et économie circulaire
+      Euro 7: Industrie automobile, homologation et économie circulaire
+      corporate fleets: Électrification des véhicules
+      rural areas: Mobilité rurale, territoires et dépendance automobile
