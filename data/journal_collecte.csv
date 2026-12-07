@@ -59,3 +59,8 @@ date,heure,source,etat,lus,retenus,message
 2026-12-07,16:14,JORF,OK,2751,142,
 2026-12-07,16:14,Consultations MTE,OK,10,3,
 2026-12-07,16:14,Commission UE,ERREUR,0,0,HTTPError: 500 Server Error: Internal Server Error for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=road+transport&size=30&language=FR
+2026-12-07,17:17,AN,OK,2793,164,
+2026-12-07,17:17,Sénat,OK,158,7,
+2026-12-07,17:17,JORF,OK,2751,142,
+2026-12-07,17:17,Consultations MTE,OK,10,3,
+2026-12-07,17:17,Commission UE,ERREUR,0,0,HTTPError: 500 Server Error: Internal Server Error for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=road+transport&size=30&language=FR
