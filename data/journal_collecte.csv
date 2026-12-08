@@ -64,3 +64,8 @@ date,heure,source,etat,lus,retenus,message
 2026-12-07,17:17,JORF,OK,2751,142,
 2026-12-07,17:17,Consultations MTE,OK,10,3,
 2026-12-07,17:17,Commission UE,ERREUR,0,0,HTTPError: 500 Server Error: Internal Server Error for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=road+transport&size=30&language=FR
+2026-12-08,16:56,AN,OK,2795,164,
+2026-12-08,16:56,Sénat,OK,165,7,
+2026-12-08,16:56,JORF,OK,2512,132,
+2026-12-08,16:56,Consultations MTE,OK,10,4,
+2026-12-08,16:56,Commission UE,ERREUR,0,0,HTTPError: 406 Client Error: Not Acceptable for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=car+sharing&size=30&language=FR
