@@ -69,3 +69,8 @@ date,heure,source,etat,lus,retenus,message
 2026-12-08,16:56,JORF,OK,2512,132,
 2026-12-08,16:56,Consultations MTE,OK,10,4,
 2026-12-08,16:56,Commission UE,ERREUR,0,0,HTTPError: 406 Client Error: Not Acceptable for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=car+sharing&size=30&language=FR
+2026-12-09,19:26,AN,OK,2836,165,
+2026-12-09,19:26,Sénat,OK,174,7,
+2026-12-09,19:26,JORF,OK,2578,127,
+2026-12-09,19:26,Consultations MTE,OK,10,5,
+2026-12-09,19:26,Commission UE,ERREUR,0,0,HTTPError: 406 Client Error: Not Acceptable for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=car+sharing&size=30&language=FR
