@@ -154,3 +154,8 @@ date,heure,source,etat,lus,retenus,message
 2026-12-31,13:43,JORF,OK,4391,232,
 2026-12-31,13:43,Consultations MTE,OK,10,3,
 2026-12-31,13:43,Commission UE,ERREUR,0,0,HTTPError: 406 Client Error: Not Acceptable for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=car+sharing&size=30&language=FR
+2027-01-01,14:12,AN,ERREUR,0,0,BadZipFile: File is not a zip file
+2027-01-01,14:12,Sénat,ERREUR,0,0,"ConnectionError: HTTPSConnectionPool(host='www.senat.fr', port=443): Max retries exceeded with url: /rss/textes.rss (Caused by NewConnectionError(""HTTPSConnection(host='www.senat.fr', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable""))"
+2027-01-01,14:12,JORF,OK,5262,262,
+2027-01-01,14:12,Consultations MTE,OK,10,3,
+2027-01-01,14:12,Commission UE,ERREUR,0,0,HTTPError: 406 Client Error: Not Acceptable for url: https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=car+sharing&size=30&language=FR
